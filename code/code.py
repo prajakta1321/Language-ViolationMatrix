@@ -60,3 +60,4 @@ def add_violation(button):
                         violations.append({"Time": time_dropdown.value,"Language": language,"No. of Years": years,"Violation": "Yes"})
                         print("Violation added successfully.")
         show_table()
+def complete_table(button):
