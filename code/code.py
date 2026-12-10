@@ -61,3 +61,4 @@ def add_violation(button):
                         print("Violation added successfully.")
         show_table()
 def complete_table(button):
+        global step_c_table
