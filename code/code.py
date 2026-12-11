@@ -64,3 +64,4 @@ def complete_table(button):
         global step_c_table
         step_c_table = create_current_table()
         with message_output:
+                clear_output()
