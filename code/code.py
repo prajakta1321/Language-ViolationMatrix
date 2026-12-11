@@ -65,3 +65,4 @@ def complete_table(button):
         step_c_table = create_current_table()
         with message_output:
                 clear_output()
+                print("STEP C TABLE COMPLETED SUCCESSFULLY.")
