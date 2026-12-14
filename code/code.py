@@ -67,3 +67,4 @@ def complete_table(button):
                 clear_output()
                 print("STEP C TABLE COMPLETED SUCCESSFULLY.")
         with table_output:
+                clear_output()
