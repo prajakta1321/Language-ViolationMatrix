@@ -69,3 +69,5 @@ def complete_table(button):
         with table_output:
                 clear_output()
                 display(step_c_table)
+
+add_button.on_click(add_violation)
