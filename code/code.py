@@ -71,3 +71,4 @@ def complete_table(button):
                 display(step_c_table)
 
 add_button.on_click(add_violation)
+complete_button.on_click(complete_table)
