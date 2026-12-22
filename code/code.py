@@ -75,4 +75,5 @@ complete_button.on_click(complete_table)
 
 print("STEP C - Violation Check")
 print()
+
 print("Select 'Yes' if there are violations.")
