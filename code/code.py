@@ -77,3 +77,4 @@ print("STEP C - Violation Check")
 print()
 
 print("Select 'Yes' if there are violations.")
+print("Add each violation separately.")
