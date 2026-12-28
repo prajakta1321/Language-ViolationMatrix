@@ -81,4 +81,5 @@ print("Select 'Yes' if there are violations.")
 print("Add each violation separately.")
 
 print("When finished, click 'Complete Table'.")
+
 print()
