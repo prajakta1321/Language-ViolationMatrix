@@ -85,3 +85,4 @@ print("When finished, click 'Complete Table'.")
 print()
 
 display(violation_dropdown)
+print()
